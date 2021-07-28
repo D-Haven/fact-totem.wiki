@@ -5,7 +5,7 @@ Scratch pad for future ideas.  The first use case for fact-totem is not really m
 ### Migrate off of Badger?
 
 * Write our own append only data storage
-* Use a Merkle tree to provide validation
+* Use a Merkle tree to provide validation https://pkg.go.dev/github.com/keybase/go-merkle-tree
 * Use another form for searching the index
 
 Open questions deal with how we intend to store our data.  The use of ULID works well for ids that increment predictably and provide order.  However, now we need the hash for the data content, etc.  So the questions include:
