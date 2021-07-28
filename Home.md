@@ -26,3 +26,5 @@ Having a known set of valid schemas would be useful for a given aggregate.  That
 * Validation flags, transactions are marked as validated referencing the schema
 * Effective dates, transactions are schema validated from a specific date moving forward, and legacy records will be marked validated
 * Rejected transactions on validation failure (400 response)
+
+https://github.com/xeipuuv/gojsonschema
