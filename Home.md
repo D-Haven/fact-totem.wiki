@@ -13,7 +13,7 @@ Open questions deal with how we intend to store our data.  The use of ULID works
 1. file per transaction (parent directories are for aggregate and entity identifiers)
 2. file(s) per entity (parent directory is aggregate, each transaction embedded in the file, max size per file)
 
-The Badger solution is one database for all data.  It works, but may not scale if we have millions of transactions.
+The Badger solution is one database for all data.  It works, but may not scale across multiple nodes if we have millions of high-throughput transactions.
 
 ### Feasible to have index search generated at runtime?
 
